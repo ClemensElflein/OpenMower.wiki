@@ -56,3 +56,16 @@ For the docking station you will need:
 
 - **1x ArduSimple RTK GPS board**
 - [1x Raspberry Pi](https://amzn.to/3O0qUoz). I am using the Pi4 4 GB for this, you should be fine with any other model, tough. The base station really does not need much computing power.
+
+
+
+# FAQ
+
+- **How much does it cost?**
+Approx 350 for the mower + 400 for RTK GPS + 100 (yeah, semiconductor shortage..) for a Raspberry Pi + 200 for custom hardware.
+- **Is there a step-by-step instruction?**
+Not yet. I'm working on it. The second mower is already ordered.
+- **Is there a modding kit I can buy?**
+No, I'm currently not selling any hardware. The project is just too immature for this.
+- **Can I build one?**
+Yes, but you need technical + soldering skills. It is not an easy task.
