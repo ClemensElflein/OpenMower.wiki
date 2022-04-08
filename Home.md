@@ -39,7 +39,7 @@ For the robot, you will need:
 - **Optional Stuff**
   - **1x Mower Interface Board:** In order to interface the buttons on the mower. Not yet supported by software, you can add it later.
   - **1x USB angle connector:** If you want to use the mower's USB port. This is a good idea for connecting a Gamepad etc. [I'm using this one.](https://amzn.to/3ukNAIj)
-  - **1x Speaker + DFPlayer module:** If you want to have sound output. Not yet supported by software, you can add it later. [](https://amzn.to/3umiMqR)
+  - **1x Speaker + DFPlayer module:** If you want to have sound output. Not yet supported by software, you can add it later. [I'm using this one](https://amzn.to/3umUDAp)
 
 
 
